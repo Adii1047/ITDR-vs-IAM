@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITDR vs IAM: Understanding the Critical Difference</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+        
+        .intro-stat {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 1.1em;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        
+        h2 {
+            color: #34495e;
+            font-size: 1.6em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .card h3 {
+            color: #3498db;
+            margin-top: 0;
+        }
+        
+        .warning-box {
+            background: #ffebee;
+            padding: 20px;
+            border-left: 4px solid #e74c3c;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        
+        .highlight-box {
+            background: #e3f2fd;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        
+        .key-differences {
+            background: #fff;
+            padding: 25px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        .comparison-table th {
+            background: #3498db;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .comparison-table td {
+            padding: 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .identity-types {
+            background: #f0f7ff;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 1px solid #b3d9ff;
+        }
+        
+        .conclusion {
+            background: #e8f5e9;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .download-btn {
+            background: #3498db;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            transition: background 0.3s ease;
+        }
+        
+        .download-btn:hover {
+            background: #2980b9;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #000;
+            font-size: 0.9em;
+        }
+        
+        .emphasis {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ITDR vs IAM</h1>
+        
+        <div class="intro-stat">
+            <strong>More than 80% of data breaches involve compromised identities.</strong><br>
+            Your IAM solution controls who gets in. But what happens after that?
+        </div>
+        
+        <h2>The Identity Security Gap</h2>
+        <p>Organizations invest heavily in IAM solutions to manage access. Yet breaches continue to exploit identity-based attack vectors. The reason is simple: <span class="emphasis">IAM stops at the door, while threats operate inside your environment.</span></p>
+        
+        <p>This gap between access management and threat detection creates a blind spot that attackers actively exploit. Understanding the distinction between IAM and ITDR is critical for building comprehensive identity security.</p>
+        
+        <div class="comparison-grid">
+            <div class="card">
+                <h3>Identity and Access Management (IAM)</h3>
+                <p><strong>The Gatekeeper</strong></p>
+                <p>IAM establishes the rules of access:</p>
+                <ul>
+                    <li>User provisioning and deprovisioning</li>
+                    <li>Authentication mechanisms (MFA, SSO)</li>
+                    <li>Role-based access control (RBAC)</li>
+                    <li>Password and credential policies</li>
+                    <li>Compliance reporting for access</li>
+                </ul>
+                <p><em>Think of IAM as your security checkpoint: it verifies credentials and grants access based on predefined policies.</em></p>
+            </div>
+            
+            <div class="card">
+                <h3>Identity Threat Detection and Response (ITDR)</h3>
+                <p><strong>The Watchdog</strong></p>
+                <p>ITDR monitors and protects active identities:</p>
+                <ul>
+                    <li>Behavioral analysis of identity usage</li>
+                    <li>Detection of compromised credentials</li>
+                    <li>Real-time threat response</li>
+                    <li>Investigation of identity-based incidents</li>
+                    <li>Automated remediation actions</li>
+                </ul>
+                <p><em>ITDR is your security operations center: it watches what identities do after authentication and responds to threats.</em></p>
+            </div>
+        </div>
+        
+        <div class="warning-box">
+            <h3>⚠️ The Critical Distinction</h3>
+            <p><strong>IAM asks:</strong> "Should this identity have access?"<br>
+            <strong>ITDR asks:</strong> "Is this identity doing something malicious?"</p>
+            <p>Without ITDR, you're blind to threats using legitimate credentials.</p>
+        </div>
+        
+        <h2>Detailed Comparison</h2>
+        <table class="comparison-table">
+            <tr>
+                <th>Capability</th>
+                <th>IAM</th>
+                <th>ITDR</th>
+            </tr>
+            <tr>
+                <td><strong>Primary Purpose</strong></td>
+                <td>Manage and control access rights</td>
+                <td>Detect and stop identity threats</td>
+            </tr>
+            <tr>
+                <td><strong>Operational Mode</strong></td>
+                <td>Policy-based (preventive)</td>
+                <td>Behavior-based (detective)</td>
+            </tr>
+            <tr>
+                <td><strong>Time of Action</strong></td>
+                <td>At authentication time</td>
+                <td>Post-authentication, continuous</td>
+            </tr>
+            <tr>
+                <td><strong>Threat Coverage</strong></td>
+                <td>Unauthorized access attempts</td>
+                <td>Compromised credentials, insider threats</td>
+            </tr>
+            <tr>
+                <td><strong>Response Capability</strong></td>
+                <td>Grant/deny access</td>
+                <td>Isolate, remediate, investigate</td>
+            </tr>
+            <tr>
+                <td><strong>Data Focus</strong></td>
+                <td>Identity attributes and policies</td>
+                <td>Identity behavior and anomalies</td>
+            </tr>
+        </table>
+        
+        <div class="identity-types">
+            <h3>Critical Coverage: Human, Non-Human, and AI Identities</h3>
+            <p>Modern environments contain more machine identities than human ones. Both IAM and ITDR must address:</p>
+            <ul>
+                <li><strong>Human Identities:</strong> Employees, contractors, partners, customers</li>
+                <li><strong>Non-Human Identities:</strong> Service accounts, API keys, OAuth apps, workload identities, bots</li>
+                <li><strong>AI Identities:</strong> LLM agents, AI assistants, automated workflows, ML model endpoints</li>
+            </ul>
+            <p>Non-human and AI identities often have broader permissions and fewer security controls, making ITDR essential for detecting their compromise.</p>
+        </div>
+        
+        <h2>Real-World Attack Scenarios</h2>
+        
+        <h3>Scenario 1: Compromised Developer Account</h3>
+        <p><strong>IAM Response:</strong> Valid credentials = Access granted ✓<br>
+        <strong>ITDR Response:</strong> Detects unusual code repository access patterns, API usage spike, and data exfiltration attempts. Automatically limits permissions and alerts security team.</p>
+        
+        <h3>Scenario 2: Malicious Service Account</h3>
+        <p><strong>IAM Response:</strong> Service account has required permissions ✓<br>
+        <strong>ITDR Response:</strong> Identifies the service account accessing resources outside normal patterns, attempting privilege escalation, and triggers immediate containment.</p>
+        
+        <h3>Scenario 3: Insider Threat</h3>
+        <p><strong>IAM Response:</strong> Employee using assigned access ✓<br>
+        <strong>ITDR Response:</strong> Detects bulk data downloads, access to unusually sensitive files, and off-hours activity. Initiates forensic capture and access restrictions.</p>
+        
+        <div class="highlight-box">
+            <h3>Integration Benefits: Better Together</h3>
+            <p>When IAM and ITDR work together, they create a feedback loop that strengthens your entire identity security posture:</p>
+            <ol>
+                <li><strong>Context Enrichment:</strong> IAM provides identity context that makes ITDR detection more accurate</li>
+                <li><strong>Automated Response:</strong> ITDR can trigger IAM to modify or revoke access in real-time</li>
+                <li><strong>Comprehensive Visibility:</strong> See both who has access and how they're using it</li>
+                <li><strong>Reduced False Positives:</strong> IAM data helps ITDR understand legitimate access patterns</li>
+            </ol>
+        </div>
+        
+        <h2>Implementation Considerations</h2>
+        
+        <div class="comparison-grid">
+            <div class="card">
+                <h3>IAM Implementation Focus</h3>
+                <ul>
+                    <li>Directory service integration</li>
+                    <li>Application onboarding</li>
+                    <li>Access workflow automation</li>
+                    <li>Governance and compliance</li>
+                    <li>User lifecycle management</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>ITDR Implementation Focus</h3>
+                <ul>
+                    <li>Identity activity monitoring</li>
+                    <li>Baseline behavior establishment</li>
+                    <li>Threat detection rule tuning</li>
+                    <li>Response playbook creation</li>
+                    <li>Multi-environment coverage</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="conclusion">
+            <p><strong>IAM alone is no longer sufficient.</strong> With identity-based attacks dominating the threat landscape, organizations need both preventive (IAM) and detective (ITDR) controls.</p>
+            
+            <p>Start by assessing your current identity security posture:</p>
+            <ul>
+                <li>Do you have visibility into post-authentication identity behavior?</li>
+                <li>Can you detect compromised credentials being used legitimately?</li>
+                <li>Are your non-human identities monitored for threats?</li>
+                <li>Can you respond to identity threats in real-time?</li>
+            </ul>
+            
+            <p><strong>Wherever you stand today, this cheat sheet helps you benchmark and improve your ITDR approach.</strong></p>
+            
+            <button class="download-btn" onclick="window.print()">Download ITDR Cheatsheet</button>
+        </div>
+        
+        <div class="footer">
+            <p>Permiso combines Identity Threat Detection and Response (ITDR) with Identity Security Posture Management (ISPM) to secure all identity types across all environments.</p>
+        </div>
+    </div>
+</body>
+</html>
